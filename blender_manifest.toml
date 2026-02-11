@@ -1,0 +1,21 @@
+blender_version_min = "5.0.0"
+
+id = "survey_image_aligner"
+
+license = ["SPDX:GPL-3.0-or-later"]
+
+maintainer = "Jan Holinka <jan.holinka@seznam.cz>"
+
+module = "survey_image_aligner"
+
+name = "Survey Image Aligner"
+
+schema_version = "1.0.0"
+
+tagline = "Align image plane based on two points on image and two points in 3D space (X,Y only)"
+
+type = "add-on"
+
+version = "1.0.0"
+
+tags = ["3D View", "User Interface", "Object", "Survey", "Image"]
